@@ -4925,6 +4925,26 @@ body.touchUiEnabled #mobileFreeDragBtn.active{
 }
 
 </style>
+
+<style id="aiPackingStyles">
+.aiPackingLauncher{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin:12px 0;padding:13px 15px;border:1px solid #7c9bc4;border-radius:12px;background:linear-gradient(120deg,rgba(55,115,190,.14),rgba(50,170,145,.12));color:inherit;text-align:left;cursor:pointer;font:inherit}
+.aiPackingLauncher strong{display:block;font-size:15px}.aiPackingLauncher small{display:block;margin-top:3px;font-size:12px;opacity:.75}
+.aiPackingLauncher .aiLauncherIcon{font-size:23px}
+.aiPackingModal{position:fixed;inset:0;z-index:100000;display:none;align-items:center;justify-content:center;padding:clamp(8px,2vw,24px);background:rgba(12,20,32,.62);backdrop-filter:blur(3px)}
+.aiPackingModal.open{display:flex}
+.aiPackingDialog{position:relative;display:flex;flex-direction:column;width:min(980px,100%);max-height:min(92vh,1000px);overflow:hidden;border:1px solid var(--border,#cbd5e1);border-radius:16px;background:var(--panel-bg,#fff);color:var(--text,#172033);box-shadow:0 24px 80px rgba(0,0,0,.3)}
+.aiPackingDialogHeader{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--border,#cbd5e1);background:var(--panel-bg,#fff)}
+.aiPackingDialogHeader strong{font-size:16px}.aiPackingClose{width:36px;height:36px;border:1px solid var(--border,#cbd5e1);border-radius:9px;background:transparent;color:inherit;font-size:22px;cursor:pointer}
+.aiPackingDialogBody{overflow:auto;padding:12px 16px 18px}
+.aiPackingPanel{margin:0;padding:0;border:0;border-radius:0;background:transparent}
+@media(max-width:600px){.aiPackingModal{padding:0}.aiPackingDialog{width:100%;height:100%;max-height:100vh;border-radius:0}.aiPackingDialogBody{padding:10px 12px 18px}}
+
+.aiPackingPanel h2{font-size:17px;margin:0 0 8px}.aiPackingHint{font-size:12px;color:var(--muted,#667085);line-height:1.55;margin:0 0 10px}
+.aiPackingToolbar,.aiRowTop{display:flex;align-items:end;justify-content:space-between;gap:8px;flex-wrap:wrap}.aiPackingToolbar{margin:12px 0 8px}.aiPackingToolbar button,.aiRemoveRow{border:1px solid #8b9ab0;border-radius:8px;padding:7px 10px;background:var(--button-bg,#f5f7fa);color:inherit;cursor:pointer;font-weight:600}
+.aiItemRows{display:grid;gap:8px}.aiItemRow{position:relative}.aiDragHandle{display:inline-flex;align-items:center;justify-content:center;align-self:center;cursor:grab;user-select:none;color:var(--muted,#64748b);font-size:20px;line-height:1;padding:5px}.aiItemRow.aiDragging{opacity:.45}.aiItemRow.aiDragOver{outline:2px dashed var(--accent,#3b82f6);outline-offset:2px}.aiItemRow{border:1px solid var(--border,#cbd5e1);border-radius:10px;padding:10px;background:rgba(255,255,255,.55)}.aiRowTop{display:grid;grid-template-columns:28px minmax(115px,1.1fr) minmax(72px,.55fr) minmax(95px,1fr) minmax(95px,1fr) minmax(72px,.55fr) auto;align-items:end;gap:7px}.aiRowTop .aiField{min-width:0;max-width:none}.aiRowTop .aiRemoveRow{white-space:nowrap}.aiRowTop .aiUnitField{max-width:none}@media(max-width:650px){.aiRowTop{grid-template-columns:repeat(2,minmax(0,1fr))}.aiRowTop .aiRemoveRow{grid-column:span 2}}.aiField{display:flex;flex-direction:column;gap:4px;font-size:12px;min-width:90px;flex:1}.aiField input,.aiField select{box-sizing:border-box;width:100%;min-width:0;padding:7px;border:1px solid #aab4c2;border-radius:7px;background:var(--input-bg,#fff);color:inherit;font:inherit}.aiShapeField{max-width:150px}.aiQuantity{max-width:110px}.aiDimensions{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}.aiDimensions .aiField{max-width:180px}.aiGapFields{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.aiGapFields label{display:flex;flex-direction:column;gap:4px;font-size:12px;flex:1;min-width:120px}.aiGapFields input{padding:8px;border:1px solid #aab4c2;border-radius:7px;background:var(--input-bg,#fff);color:inherit;min-width:0}
+.aiPackingActions{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}.aiPackingActions button,.aiPlanTabs button{border:1px solid #8b9ab0;border-radius:8px;padding:8px 11px;background:var(--button-bg,#f5f7fa);color:inherit;cursor:pointer;font-weight:600}.aiPackingActions .aiPrimary{background:#2563eb;color:white;border-color:#2563eb}.aiPackingActions button:disabled{opacity:.45;cursor:not-allowed}
+.aiPackingStatus{font-size:13px;line-height:1.5;margin:10px 0}.aiPlanTabs{display:flex;gap:6px;flex-wrap:wrap;margin:9px 0}.aiPlanTabs button.active{background:#2563eb;color:#fff;border-color:#2563eb}.aiPackingSvgWrap{border:1px solid var(--border,#cbd5e1);border-radius:9px;background:#fff;overflow:hidden}.aiPackingSvg{display:block;width:100%;max-height:430px}.aiPackingLegend{font-size:12px;display:flex;gap:12px;flex-wrap:wrap;margin:8px 0}.aiPackingLegend span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;background:#76a9e8}.aiPackingLegend .circleKey:before{border-radius:50%;background:#e4a45b}.aiPackingLegend .squareKey:before{background:#76a9e8}.aiPackingLegend .existingKey:before{background:#cbd5e1}
+</style>
 </head>
 <body>
 <div class="pageHeader">
@@ -6570,10 +6590,13 @@ function finalizePlan(plan,sx,sy,w,h){
       tray:null,minSafe:0,maxSafe:Math.max(w,h),tailX:w,tailY:h,balance:Infinity
     }};
   }
-  const minX=Math.min(...items.map(i=>i.x));
-  const minY=Math.min(...items.map(i=>i.y));
-  const maxX=Math.max(...items.map(i=>i.x+i.w));
-  const maxY=Math.max(...items.map(i=>i.y+i.h));
+  let minX=Infinity,minY=Infinity,maxX=-Infinity,maxY=-Infinity;
+  for(const item of items){
+    minX=Math.min(minX,item.x);
+    minY=Math.min(minY,item.y);
+    maxX=Math.max(maxX,item.x+item.w);
+    maxY=Math.max(maxY,item.y+item.h);
+  }
   const safeSpace={
     left:Math.max(0,minX-sx),
     right:Math.max(0,sx+w-maxX),
@@ -6790,12 +6813,36 @@ function activePrimaryItems(){
     .filter(x=>!deletedPrimary.has(x.index));
 }
 
+function normalizeClearance(gap=0){
+  if(typeof gap==="number")return {x:Math.max(0,gap),y:Math.max(0,gap)};
+  return {
+    x:Math.max(0,Number(gap?.x)||0),
+    y:Math.max(0,Number(gap?.y)||0)
+  };
+}
+
+// 圓形與矩形的精確圓角距離判斷；X/Y 安全間距分別套用，避免以較大值套用兩軸。
 function intersectsCircleRect(cx,cy,r,rect,gap=0){
-  const nearestX=Math.max(rect.x,Math.min(cx,rect.x+rect.w));
-  const nearestY=Math.max(rect.y,Math.min(cy,rect.y+rect.h));
+  const clearance=normalizeClearance(gap);
+  const left=rect.x-clearance.x;
+  const right=rect.x+rect.w+clearance.x;
+  const top=rect.y-clearance.y;
+  const bottom=rect.y+rect.h+clearance.y;
+  const nearestX=Math.max(left,Math.min(cx,right));
+  const nearestY=Math.max(top,Math.min(cy,bottom));
   const dx=cx-nearestX;
   const dy=cy-nearestY;
-  return dx*dx+dy*dy < (r+gap)*(r+gap)-EPS;
+  return dx*dx+dy*dy < r*r-EPS;
+}
+
+function circlePairCollidesWithClearance(a,b,gapX=0,gapY=0){
+  const dx=a.cx-b.cx;
+  const dy=a.cy-b.cy;
+  const distance=Math.hypot(dx,dy);
+  if(distance<=EPS)return true;
+  const ux=dx/distance,uy=dy/distance;
+  const directionalGap=Math.hypot(gapX*ux,gapY*uy);
+  return distance < a.r+b.r+directionalGap-EPS;
 }
 
 function rectsOverlap(a,b,gapX=0,gapY=0){
@@ -6810,7 +6857,7 @@ function rectsOverlap(a,b,gapX=0,gapY=0){
 function secondaryRectCollides(rect,gapX,gapY){
   for(const {item} of activePrimaryItems()){
     if(item.type==="circle"){
-      if(intersectsCircleRect(item.cx,item.cy,item.r,rect,Math.max(gapX,gapY)))return true;
+      if(intersectsCircleRect(item.cx,item.cy,item.r,rect,{x:gapX,y:gapY}))return true;
     }else if(rectsOverlap(rect,item,gapX,gapY)){
       return true;
     }
@@ -6818,7 +6865,7 @@ function secondaryRectCollides(rect,gapX,gapY){
 
   for(const item of secondaryItems){
     if(item.type==="circle"){
-      if(intersectsCircleRect(item.cx,item.cy,item.r,rect,Math.max(gapX,gapY)))return true;
+      if(intersectsCircleRect(item.cx,item.cy,item.r,rect,{x:gapX,y:gapY}))return true;
     }else if(rectsOverlap(rect,item,gapX,gapY)){
       return true;
     }
@@ -6828,20 +6875,20 @@ function secondaryRectCollides(rect,gapX,gapY){
 }
 
 function secondaryCircleCollides(cx,cy,r,gapX,gapY){
-  const gap=Math.max(gapX,gapY);
+  const candidate={cx,cy,r};
 
   for(const {item} of activePrimaryItems()){
     if(item.type==="circle"){
-      if(Math.hypot(cx-item.cx,cy-item.cy)<r+item.r+gap-EPS)return true;
-    }else if(intersectsCircleRect(cx,cy,r,item,gap)){
+      if(circlePairCollidesWithClearance(candidate,item,gapX,gapY))return true;
+    }else if(intersectsCircleRect(cx,cy,r,item,{x:gapX,y:gapY})){
       return true;
     }
   }
 
   for(const item of secondaryItems){
     if(item.type==="circle"){
-      if(Math.hypot(cx-item.cx,cy-item.cy)<r+item.r+gap-EPS)return true;
-    }else if(intersectsCircleRect(cx,cy,r,item,gap)){
+      if(circlePairCollidesWithClearance(candidate,item,gapX,gapY))return true;
+    }else if(intersectsCircleRect(cx,cy,r,item,{x:gapX,y:gapY})){
       return true;
     }
   }
@@ -7110,11 +7157,10 @@ function runSpaceAnalysis(){
 }
 
 function clearSpaceAnalysis(){
+  // 僅清除空間分析結果；量測標註、待完成量測及移動復原紀錄
+  // 屬於不同工具狀態，不應因清除分析而被一併刪除。
   emptyZones=[];
   analysisVisible=false;
-  measurements=[];
-  pendingMeasurePoint=null;
-  moveHistory=[];
   renderCurrent();
   updateAnalysisResults();
   updateV5Status();
@@ -9177,10 +9223,13 @@ function adaptiveCirclePlanScore(items,c){
     compactness:Infinity
   };
 
-  const left=Math.min(...items.map(item=>item.cx-item.r));
-  const right=Math.max(...items.map(item=>item.cx+item.r));
-  const top=Math.min(...items.map(item=>item.cy-item.r));
-  const bottom=Math.max(...items.map(item=>item.cy+item.r));
+  let left=Infinity,right=-Infinity,top=Infinity,bottom=-Infinity;
+  for(const item of items){
+    left=Math.min(left,item.cx-item.r);
+    right=Math.max(right,item.cx+item.r);
+    top=Math.min(top,item.cy-item.r);
+    bottom=Math.max(bottom,item.cy+item.r);
+  }
 
   const edgeBalance=
     Math.abs((left-c.SX)-((c.SX+c.UL)-right))+
@@ -13937,6 +13986,237 @@ requestAnimationFrame(()=>{
 })();
 
 </script>
+
+<script id="aiPackingFeature">
+(()=>{
+  const host=document.querySelector('.controlPanel h1');
+  if(!host || document.getElementById('aiPackingPanel')) return;
+
+  // 入口留在主控制區，完整排盤工作區獨立顯示於彈出視窗。
+  const launcher=document.createElement('button');
+  launcher.type='button';launcher.id='aiPackingLauncher';launcher.className='aiPackingLauncher';
+  launcher.innerHTML='<span><strong>✦ AI計算</strong><small>新增工件尺寸與數量，計算多種排列方案並套用至模擬器</small></span><span class="aiLauncherIcon" aria-hidden="true">↗</span>';
+  host.insertAdjacentElement('afterend',launcher);
+
+  const modal=document.createElement('div');
+  modal.id='aiPackingModal';modal.className='aiPackingModal';
+  modal.setAttribute('role','presentation');
+  modal.innerHTML=`<section class="aiPackingDialog" role="dialog" aria-modal="true" aria-labelledby="aiPackingDialogTitle">
+    <header class="aiPackingDialogHeader"><strong id="aiPackingDialogTitle">✦ AI計算</strong><button type="button" class="aiPackingClose" id="aiPackingClose" aria-label="關閉排盤視窗">×</button></header>
+    <div class="aiPackingDialogBody"><section class="aiPackingPanel" id="aiPackingPanel">
+    <h2>✦ AI計算</h2>
+    <p class="aiPackingHint">新增工件種類，設定形狀、尺寸與數量。吋數換算依照主畫面「載盤設定」選擇的 1 吋 = 25 mm 或 25.4 mm；排列計算統一使用 mm。AI 專用間距獨立設定，預設 0 mm。</p>
+    <div class="aiPackingToolbar"><strong>工件清單</strong><div class="aiPackingActions"><button type="button" id="aiAddRow">＋ 新增工件種類</button><button type="button" id="aiClearRows">清空清單</button></div></div>
+    <div id="aiItemRows" class="aiItemRows"></div>
+    <div class="aiGapFields">
+      <label>AI 間距 X（mm）<input id="aiGapX" type="number" min="0" step="0.1" value="0"></label>
+      <label>AI 間距 Y（mm）<input id="aiGapY" type="number" min="0" step="0.1" value="0"></label>
+    </div>
+    <div class="aiGapFields"><label>展示方案數量<input id="aiPlanCount" type="number" min="1" max="10" step="1" value="3"></label></div>
+    <div class="aiPackingActions"><button type="button" class="aiPrimary" id="aiPackingRun">計算排列方案</button></div>
+    <div id="aiPackingStatus" class="aiPackingStatus" aria-live="polite">請新增工件種類，再按「計算排列方案」。</div>
+    <div id="aiPackingResults" hidden><div class="aiPlanTabs" id="aiPackingTabs"></div><div class="aiPackingSvgWrap"><svg id="aiPackingSvg" class="aiPackingSvg" role="img" aria-label="多尺寸工件排盤預覽"></svg></div><div class="aiPackingLegend"><span class="circleKey">圓形工件</span><span class="squareKey">方形／矩形工件</span></div><div id="aiPackingDetails" class="aiPackingHint"></div><div class="aiPackingActions"><button type="button" class="aiPrimary" id="aiPackingApply" disabled>套用此方案（取代目前排列）</button></div></div></section></div></section>`;
+  document.body.append(modal);
+
+  const $=id=>document.getElementById(id);
+  const openModal=()=>{modal.classList.add('open');document.body.style.overflow='hidden';$('aiPackingClose').focus();};
+  const closeModal=()=>{modal.classList.remove('open');document.body.style.overflow='';launcher.focus();};
+  launcher.addEventListener('click',openModal);
+  $('aiPackingClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',event=>{if(event.target===modal)closeModal();});
+  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&modal.classList.contains('open'))closeModal();});
+  let rowSerial=0,plans=[],selected=0,ctxNow=null,baseSignature='';
+  // 吋數換算完全沿用主模擬器「載盤設定」中的 1 吋設定。
+  const getTrayInchFactor=()=>document.getElementById('inchFactor254')?.checked?25.4:25;
+  const makeField=(label,type,value,min='0',step='0.1')=>{
+    const wrap=document.createElement('label');wrap.className='aiField';wrap.append(document.createTextNode(label));
+    const input=document.createElement('input');input.type=type;input.value=value;input.min=min;input.step=step;input.required=true;wrap.append(input);return {wrap,input};
+  };
+  function refreshRowFields(row, preserve=false){
+    const shape=row.querySelector('.aiShape').value,fields=row.querySelector('.aiDimensions');
+    const old=row._dimInputs?row._dimInputs.map(input=>input.value):[];
+    fields.replaceChildren();row._dimInputs=[];
+    const defs=shape==='circle'?[['直徑',old[0]||'0']]:shape==='square'?[['邊長',old[0]||'0']]:[['長度',old[0]||'0'],['寬度',old[1]||'0']];
+    defs.forEach(([label,value])=>{const f=makeField(label,'number',value,'0.001','0.1');f.input.classList.add('aiDimensionInput');fields.append(f.wrap);row._dimInputs.push(f.input);});
+  }
+  function addRow(shape='circle',values=null){
+    const row=document.createElement('div');row.className='aiItemRow';row.dataset.rowId=String(++rowSerial);
+    const top=document.createElement('div');top.className='aiRowTop';
+    const grip=document.createElement('span');grip.className='aiDragHandle';grip.textContent='⠿';grip.title='拖曳調整優先順序';grip.draggable=true;grip.setAttribute('aria-label','拖曳調整優先順序');top.append(grip);
+    const selectWrap=document.createElement('label');selectWrap.className='aiField aiShapeField';selectWrap.append(document.createTextNode('形狀'));
+    const select=document.createElement('select');select.className='aiShape';
+    [['circle','圓形'],['square','正方形'],['rect','長方形']].forEach(([v,t])=>{const o=document.createElement('option');o.value=v;o.textContent=t;select.append(o);});
+    select.value=shape;selectWrap.append(select);top.append(selectWrap);
+    const count=makeField('數量','number','1','1','1');count.input.className='aiQuantity';count.input.max='60';top.append(count.wrap);
+    const dimensions=document.createElement('div');dimensions.className='aiDimensions';dimensions.style.display='contents';
+    const unitWrap=document.createElement('label');unitWrap.className='aiField aiUnitField';unitWrap.append(document.createTextNode('尺寸單位'));
+    const unit=document.createElement('select');unit.className='aiUnit';[['mm','mm'],['inch','吋']].forEach(([v,t])=>{const o=document.createElement('option');o.value=v;o.textContent=t;unit.append(o);});unitWrap.append(unit);top.append(unitWrap);
+    const remove=document.createElement('button');remove.type='button';remove.className='aiRemoveRow';remove.textContent='移除';remove.addEventListener('click',()=>row.remove());
+    top.append(dimensions,remove);row.append(top);$('aiItemRows').append(row);
+    grip.addEventListener('dragstart',event=>{row.classList.add('aiDragging');event.dataTransfer.effectAllowed='move';event.dataTransfer.setData('text/plain',row.dataset.rowId);});
+    grip.addEventListener('dragend',()=>{$('aiItemRows').querySelectorAll('.aiItemRow').forEach(item=>item.classList.remove('aiDragging','aiDragOver'));});
+    row.addEventListener('dragover',event=>{if(!$('aiItemRows').querySelector('.aiDragging'))return;event.preventDefault();row.classList.add('aiDragOver');});
+    row.addEventListener('dragleave',()=>row.classList.remove('aiDragOver'));
+    row.addEventListener('drop',event=>{event.preventDefault();row.classList.remove('aiDragOver');const dragged=$('aiItemRows').querySelector('.aiDragging');if(!dragged||dragged===row)return;const rect=row.getBoundingClientRect();$('aiItemRows').insertBefore(dragged,event.clientY<rect.top+rect.height/2?row:row.nextSibling);});
+    select.addEventListener('change',()=>refreshRowFields(row));
+    unit.addEventListener('change',()=>{const inchFactor=getTrayInchFactor();const factor=unit.value==='inch'?1/inchFactor:inchFactor;row._dimInputs.forEach(input=>{const v=Number(input.value);if(Number.isFinite(v)&&v>0)input.value=Number((v*factor).toFixed(4));});});
+    refreshRowFields(row);
+    if(values){count.input.value=values.count||1;row._dimInputs.forEach((input,i)=>input.value=values.dims[i]??input.value);if(values.unit)unit.value=values.unit;}
+    return row;
+  }
+  function readItems(){
+    const items=[];let serial=0,rowPriority=0;
+    for(const row of $('aiItemRows').querySelectorAll('.aiItemRow')){
+      const type=row.querySelector('.aiShape').value;
+      const unit=row.querySelector('.aiUnit').value;
+      const factor=unit==='inch'?getTrayInchFactor():1;
+      const dims=row._dimInputs.map(input=>Number(input.value)*factor);
+      const count=Number(row.querySelector('.aiQuantity').value);
+      if(!Number.isFinite(count)||count<1||count>60||!Number.isInteger(count))throw new Error('每種工件的數量請設定為 1～60 的整數。');
+      if(dims.some(v=>!Number.isFinite(v)||v<=0))throw new Error('工件尺寸必須大於 0 mm。');
+      const w=dims[0],h=type==='rect'?dims[1]:dims[0];
+      for(let i=0;i<count;i++)items.push({id:`ai-${row.dataset.rowId}-${i}-${serial++}`,priority:rowPriority,type:type==='circle'?'circle':'rect',shape:type,label:type==='circle'?`圓 Ø${w}`:type==='square'?`方 ${w}`:`矩形 ${w}×${h}`,w,h,r:type==='circle'?w/2:0});
+      rowPriority++;
+    }
+    if(!items.length)throw new Error('請至少新增一種工件。');
+    if(items.length>60)throw new Error('單次最多計算 60 件工件，請分批計算。');
+    return items;
+  }
+  function bounds(it){return it.type==='circle'?{l:it.cx-it.r,r:it.cx+it.r,t:it.cy-it.r,b:it.cy+it.r}:{l:it.x,r:it.x+it.w,t:it.y,b:it.y+it.h};}
+  function collides(a,b,gx,gy){
+    if(a.type!=='circle'&&b.type!=='circle')return rectsOverlap(a,b,gx,gy);
+    if(a.type==='circle'&&b.type==='circle')return circlePairCollidesWithClearance(a,b,gx,gy);
+    const c=a.type==='circle'?a:b,q=a.type==='circle'?b:a;
+    return intersectsCircleRect(c.cx,c.cy,c.r,q,{x:gx,y:gy});
+  }
+  function pack(items,variant,ctx,obstacles){
+    const {sx,sy,sw,sh,gx,gy}=ctx;const ordered=[...items];
+    const rank=(a,b)=>{
+      if(variant===1)return (b.type==='circle'?1:0)-(a.type==='circle'?1:0)||b.w*b.h-a.w*a.h;
+      if(variant===2)return b.w*b.h-a.w*a.h;
+      if(variant===3)return b.id.localeCompare(a.id);
+      if(variant===4)return Math.max(b.w,b.h)-Math.max(a.w,a.h)||b.w*b.h-a.w*a.h;
+      return Math.min(b.w,b.h)-Math.min(a.w,a.h)||b.w*b.h-a.w*a.h;
+    };
+    // 清單越上方優先級越高；同一種類內再依各方案的排序策略排列。
+    ordered.sort((a,b)=>(a.priority??0)-(b.priority??0)||rank(a,b));
+    const occupied=[...obstacles],placed=[];
+    for(const source of ordered){
+      const orientations=source.type==='rect'&&Math.abs(source.w-source.h)>1e-7?[{w:source.w,h:source.h},{w:source.h,h:source.w}]:[{w:source.w,h:source.h}];
+      let best=null,bestScore=Infinity;
+      for(const o of orientations){
+        const xs=new Set([sx]),ys=new Set([sy]),contactCandidates=[];
+        for(const p of occupied){
+          const b=bounds(p);xs.add(b.r+gx);xs.add(b.l-o.w-gx);xs.add((b.l+b.r-o.w)/2);
+          ys.add(b.b+gy);ys.add(b.t-o.h-gy);ys.add((b.t+b.b-o.h)/2);
+          if(source.type==='circle'&&p.type==='circle'){
+            for(let deg=0;deg<360;deg+=15){const rad=deg*Math.PI/180,ux=Math.cos(rad),uy=Math.sin(rad),clearance=Math.hypot(gx*ux,gy*uy),dist=source.r+p.r+clearance;contactCandidates.push({x:p.cx+ux*dist-source.r,y:p.cy+uy*dist-source.r});}
+          }
+        }
+        const candidates=[];for(const x of xs)for(const y of ys)candidates.push({x,y});candidates.push(...contactCandidates);
+        for(const {x,y} of candidates){
+          const it=source.type==='circle'?{...source,cx:x+o.w/2,cy:y+o.h/2,x,y,w:o.w,h:o.h}:{...source,x,y,w:o.w,h:o.h};
+          const b=bounds(it);if(b.l<sx-1e-7||b.t<sy-1e-7||b.r>sx+sw+1e-7||b.b>sy+sh+1e-7)continue;
+          if(occupied.some(p=>collides(it,p,gx,gy)))continue;
+          const right=sx+sw-b.r,bottom=sy+sh-b.b;
+          const px=b.l-sx,py=b.t-sy;
+          const extentW=Math.max(0,b.r-sx),extentH=Math.max(0,b.b-sy);
+          const centerX=(b.l+b.r)/2-(sx+sw/2),centerY=(b.t+b.b)/2-(sy+sh/2);
+          // 每個變體使用不同的落點目標，避免只改排序卻產生幾乎完全相同的方案。
+          let score;
+          switch(variant%10){
+            case 0: score=py*100000+px*100+extentW*.01+extentH*.001; break; // 左上、橫向優先
+            case 1: score=px*100000+py*100+extentH*.01+extentW*.001; break; // 左上、縱向優先
+            case 2: score=bottom*100000+px*100+extentW*.01; break; // 左下
+            case 3: score=right*100000+py*100+extentH*.01; break; // 右上
+            case 4: score=right*100000+bottom*100+px+py*.01; break; // 右下
+            case 5: score=(extentW*extentH)*10+py+px*.01; break; // 緊密包絡
+            case 6: score=Math.abs(centerX)+Math.abs(centerY)*1.03+py*.0001+px*.00001; break; // 中心靠攏
+            case 7: score=px*100000+bottom*100+extentH*.01; break; // 左側向下
+            case 8: score=py*100000+right*100+extentW*.01; break; // 上側向右
+            default: score=(px+py)*1000+Math.abs(px-py)*10+extentW*.01; // 對角線
+          }
+          // 穩定的細微差異，讓同分位置不會因 Set 的插入順序而全部重疊。
+          score+=Math.abs(centerX)*1e-7+Math.abs(centerY)*1e-8;
+          if(score<bestScore){bestScore=score;best=it;}
+        }
+      }
+      if(best){occupied.push(best);placed.push(best);}
+    }
+    return placed;
+  }
+  function drawShape(svg,it,fill,ns){
+    const el=(tag,attrs)=>{const n=document.createElementNS(ns,tag);Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v));svg.append(n);return n;};
+    if(it.type==='circle')el('circle',{cx:it.cx,cy:it.cy,r:it.r,fill,stroke:'#34445b','stroke-width':1.2});
+    else el('rect',{x:it.x,y:it.y,width:it.w,height:it.h,rx:1,fill,stroke:'#34445b','stroke-width':1.2});
+    const b=bounds(it),t=el('text',{x:(b.l+b.r)/2,y:(b.t+b.b)/2,'font-size':Math.max(5,Math.min(12,Math.min(b.r-b.l,b.b-b.t)*.16)),'text-anchor':'middle','dominant-baseline':'middle',fill:'#172033'});
+    t.textContent=it.label||`${Math.round(b.r-b.l)}×${Math.round(b.b-b.t)}`;
+  }
+  function renderPlan(plan,ctx){
+    const svg=$('aiPackingSvg');svg.replaceChildren();const ns='http://www.w3.org/2000/svg';
+    svg.setAttribute('viewBox',`-8 -8 ${ctx.TL+16} ${ctx.TW+16}`);svg.setAttribute('preserveAspectRatio','xMidYMid meet');
+    const el=(tag,attrs)=>{const n=document.createElementNS(ns,tag);Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v));svg.append(n);return n;};
+    el('rect',{x:0,y:0,width:ctx.TL,height:ctx.TW,fill:'#f8fafc',stroke:'#27364b','stroke-width':2});
+    el('rect',{x:ctx.sx,y:ctx.sy,width:ctx.sw,height:ctx.sh,fill:'none',stroke:'#64748b','stroke-dasharray':'5 4','stroke-width':1.2});
+    plan.placed.forEach(it=>drawShape(svg,it,it.type==='circle'?'#f3bd78':'#83b5ed',ns));
+  }
+  function snapshotSignature(){
+    const c=currentContext;return JSON.stringify(c?{TL:c.TL,TW:c.TW,SX:c.SX,SY:c.SY,UL:c.UL,UW:c.UW}:null);
+  }
+  function showPlan(i){
+    selected=i;const p=plans[i];if(!p)return;renderPlan(p,ctxNow);
+    document.querySelectorAll('#aiPackingTabs button').forEach((b,j)=>b.classList.toggle('active',j===i));
+    $('aiPackingDetails').textContent=`方案 ${i+1}：已安排 ${p.placed.length} / ${p.total} 件；${p.missing?'尚有 '+p.missing+' 件無法安排。':'清單內全部工件均已安排。'} 排列方式：${p.method}。橘色／藍色為本清單方案中的工件。`;
+    $('aiPackingApply').disabled=p.placed.length===0;
+  }
+  function run(){
+    plans=[];selected=0;$('aiPackingApply').disabled=true;
+    try{
+      if(!currentContext)throw new Error('請先確認主畫面的載盤長寬與安全內縮設定，再使用 AI 計算。');
+      const items=readItems(),c=currentContext,gx=Math.max(0,Number($('aiGapX').value)||0),gy=Math.max(0,Number($('aiGapY').value)||0);
+      const sw=c.UL,sh=c.UW;if(!(sw>0&&sh>0))throw new Error('目前載盤安全範圍無效，請檢查載盤與內縮設定。');
+      const obstacles=[];
+      ctxNow={TL:c.TL,TW:c.TW,sx:c.SX,sy:c.SY,sw,sh,gx,gy,obstacles};baseSignature=snapshotSignature();
+      const requested=Number($('aiPlanCount').value);if(!Number.isInteger(requested)||requested<1||requested>10)throw new Error('展示方案數量請輸入 1～10 的整數。');
+      const methods=['左上橫向優先','左上縱向優先','左下起排','右上起排','右下起排','緊密包絡排列','中心靠攏排列','左側向下排列','上側向右排列','對角線排列'];
+      const candidates=methods.map((method,i)=>{const placed=pack(items,i,ctxNow,obstacles);const occupied=placed.reduce((s,x)=>s+(x.type==='circle'?Math.PI*x.r*x.r:x.w*x.h),0);const bs=placed.map(bounds);const right=bs.length?Math.max(...bs.map(b=>b.r)):c.SX;const bottom=bs.length?Math.max(...bs.map(b=>b.b)):c.SY;return {method,placed,total:items.length,missing:items.length-placed.length,occupied,extent:(right-c.SX)*(bottom-c.SY)};});
+      const unique=[];for(const p of candidates.sort((a,b)=>b.placed.length-a.placed.length||a.extent-b.extent||b.occupied-a.occupied)){
+        if(unique.length>=requested)break;const sig=p.placed.map(x=>`${x.id}:${Math.round((x.type==='circle'?x.cx:x.x)*10)},${Math.round((x.type==='circle'?x.cy:x.y)*10)}`).sort().join('|');if(!unique.some(q=>q.sig===sig))unique.push({...p,sig});}
+      if(!unique.length)throw new Error('沒有產生可用排列方案。');
+      plans=unique;$('aiPackingResults').hidden=false;$('aiPackingTabs').replaceChildren();
+      plans.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.textContent=`方案 ${i+1}（${p.placed.length}/${p.total}）`;b.addEventListener('click',()=>showPlan(i));$('aiPackingTabs').append(b);});
+      const best=plans[0];$('aiPackingStatus').textContent=best.missing===0?`完成：${items.length} 件全部排入；找到 ${plans.length} 種不同方案。依目前載盤尺寸與安全內縮範圍計算。`:`計算完成：最佳方案安排 ${best.placed.length}/${best.total} 件，尚有 ${best.missing} 件未安排；可切換其他方案比較。`;
+      showPlan(0);
+    }catch(e){$('aiPackingStatus').textContent=e.message;$('aiPackingResults').hidden=true;}
+  }
+  function applySelected(){
+    const p=plans[selected];if(!p||!p.placed.length)return;
+    if(snapshotSignature()!==baseSignature){$('aiPackingStatus').textContent='目前載盤內容或位置已變更，為避免套用到錯誤位置，請重新計算排列方案。';return;}
+    const before=captureOperationState();pushOperationHistory(before);
+    currentPlan.items=[];deletedPrimary=new Set();secondaryItems=p.placed.map(item=>({...item}));undoStack=[];
+    selectedIndex=null;selectedItems=[];
+    renderCurrent();updateResultAfterManualChanges(p.placed.length);
+    $('aiPackingStatus').textContent=`已套用方案 ${selected+1}：${p.placed.length} 件工件已取代目前排列。現在可在右側圖面選取、拖曳、刪除及復原；可使用復原還原套用前的排列。`;
+    $('aiPackingApply').disabled=true;
+  }
+  // 主模擬器切換 25 / 25.4 時，清單內的吋尺寸同步換算，維持實際尺寸不變。
+  ['inchFactor25','inchFactor254'].forEach(id=>$(id)?.addEventListener('change',event=>{
+    if(!event.target.checked)return;
+    $('aiItemRows').querySelectorAll('.aiItemRow').forEach(row=>{
+      if(row.querySelector('.aiUnit')?.value!=='inch')return;
+      const oldFactor=id==='inchFactor254'?25:25.4;
+      const newFactor=getTrayInchFactor();
+      row._dimInputs.forEach(input=>{const value=Number(input.value);if(Number.isFinite(value)&&value>0)input.value=Number((value*oldFactor/newFactor).toFixed(4));});
+    });
+  }));
+  $('aiAddRow').addEventListener('click',()=>addRow('circle'));
+  $('aiPackingRun').addEventListener('click',run);
+  $('aiClearRows').addEventListener('click',()=>{$('aiItemRows').replaceChildren();plans=[];$('aiPackingResults').hidden=true;$('aiPackingStatus').textContent='清單已清空，請新增工件種類。';});
+  $('aiPackingApply').addEventListener('click',applySelected);
+  addRow('circle');
+})();
+</script>
+
 </body>
 </html>
 
